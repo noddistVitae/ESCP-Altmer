@@ -17,7 +17,7 @@
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>First Emissary</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_AltmerRaider</factionIconPath>
         <techLevel>Medieval</techLevel>
         <fixedName>Thalmor</fixedName>
         <disallowedMemes>

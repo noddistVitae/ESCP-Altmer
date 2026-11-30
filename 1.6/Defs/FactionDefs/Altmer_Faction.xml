@@ -17,7 +17,7 @@
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>Queen of the Dominion</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_AltmerDominion</factionIconPath>
         <techLevel>Medieval</techLevel>
         <fixedName>Aldmeri Dominion</fixedName>
         <disallowedMemes>

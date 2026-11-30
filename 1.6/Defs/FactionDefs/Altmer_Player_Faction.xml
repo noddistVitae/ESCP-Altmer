@@ -11,7 +11,7 @@
         <pawnSingular>Altmer</pawnSingular>
         <pawnsPlural>Altmer</pawnsPlural>
         <leaderTitle>Canon</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_AltmerSettlement</factionIconPath>
         <colorSpectrum>
             <li>(0.85, 0.7, 0.2)</li>
         </colorSpectrum>
